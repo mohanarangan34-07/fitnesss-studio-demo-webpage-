@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lite Weight | Unisex Fitness Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="#home"><span>LW</span> LITE WEIGHT</a><nav id="navLinks">
+<a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#trainers">Trainers</a><a href="#plans">Membership</a><a href="#schedule">Schedule</a><a href="#booking">Book</a><a href="#contact">Contact</a></nav><button class="menu" onclick="toggleMenu()">☰</button><a class="btn small" href="#booking">JOIN NOW</a></header>
+
+<main>
+<section id="home" class="hero">
+<div class="hero-copy"><p class="eyebrow">UNISEX FITNESS • TRAIN • TRANSFORM</p><h1>Build Strength.<br><em>Build Yourself.</em></h1><p>Premium training, expert coaching and a community designed for every body.</p><div class="actions"><a class="btn" href="#booking">BOOK A SESSION →</a><a class="btn ghost" href="#programs">EXPLORE PROGRAMS</a></div><div class="stats"><div><b>500+</b><span>Members</span></div><div><b>10+</b><span>Expert Trainers</span></div><div><b>20+</b><span>Weekly Classes</span></div></div></div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85" alt="Modern fitness studio"></div>
+</section>
+
+<section id="about" class="section split"><div><p class="eyebrow">ABOUT LITE WEIGHT</p><h2>More than a gym.<br><em>Your fitness journey.</em></h2><p>Lite Weight is a modern unisex fitness studio built around intelligent training, expert support and a welcoming environment. Whether you are starting from zero or chasing your next personal best, our programs adapt to you.</p><div class="feature-grid"><span>✓ Certified Trainers</span><span>✓ Modern Equipment</span><span>✓ Flexible Timings</span><span>✓ Personal Guidance</span></div></div><div class="about-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=85" alt="Fitness training"><div><b>5+</b><small>Years of excellence</small></div></div></section>
+
+<section id="programs" class="section"><div class="section-head"><div><p class="eyebrow">PROGRAMS</p><h2>Train with purpose.</h2></div><p>Choose a program that matches your goal, fitness level and schedule.</p></div><div class="cards">
+<article class="card"><div class="icon">01</div><h3>Strength Training</h3><p>Build power, muscle and functional strength with progressive resistance.</p><button onclick="selectProgram('Strength Training')">BOOK PROGRAM →</button></article>
+<article class="card"><div class="icon">02</div><h3>HIIT</h3><p>High-intensity sessions designed for conditioning, stamina and calorie burn.</p><button onclick="selectProgram('HIIT')">BOOK PROGRAM →</button></article>
+<article class="card"><div class="icon">03</div><h3>Cardio</h3><p>Improve endurance and cardiovascular fitness with guided training.</p><button onclick="selectProgram('Cardio')">BOOK PROGRAM →</button></article>
+<article class="card"><div class="icon">04</div><h3>Functional Training</h3><p>Move better, feel stronger and improve everyday performance.</p><button onclick="selectProgram('Functional Training')">BOOK PROGRAM →</button></article>
+</div></section>
+
+<section id="trainers" class="section dark"><div class="section-head"><div><p class="eyebrow">EXPERT TEAM</p><h2>Coaches who care.</h2></div><p>Professional guidance for sustainable progress.</p></div><div class="trainers">
+<div class="trainer"><img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=85"><div><h3>Arun Kumar</h3><p>Strength & Conditioning • 8 Years</p><button onclick="selectTrainer('Arun Kumar')">BOOK TRAINER</button></div></div>
+<div class="trainer"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=85"><div><h3>Priya Sharma</h3><p>Fitness & Wellness • 6 Years</p><button onclick="selectTrainer('Priya Sharma')">BOOK TRAINER</button></div></div>
+<div class="trainer"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=85"><div><h3>Vikram Raj</h3><p>HIIT & Functional • 7 Years</p><button onclick="selectTrainer('Vikram Raj')">BOOK TRAINER</button></div></div>
+</div></section>
+
+<section id="plans" class="section"><div class="section-head"><div><p class="eyebrow">MEMBERSHIP</p><h2>Pick your level.</h2></div></div><div class="plans">
+<div class="plan"><p>BASIC</p><h3>₹999 <small>/ month</small></h3><ul><li>Gym Access</li><li>Cardio Equipment</li><li>Basic Workout Plan</li><li>Locker Access</li></ul><button onclick="choosePlan('Basic')">CHOOSE PLAN</button></div>
+<div class="plan featured"><label>MOST POPULAR</label><p>STANDARD</p><h3>₹1,499 <small>/ month</small></h3><ul><li>Full Gym Access</li><li>Personalized Workout</li><li>Group Classes</li><li>Trainer Guidance</li><li>Locker Access</li></ul><button onclick="choosePlan('Standard')">CHOOSE PLAN</button></div>
+<div class="plan"><p>PREMIUM</p><h3>₹2,499 <small>/ month</small></h3><ul><li>Personal Trainer</li><li>Diet Guidance</li><li>All Fitness Classes</li><li>Progress Tracking</li><li>Priority Booking</li></ul><button onclick="choosePlan('Premium')">CHOOSE PLAN</button></div>
+</div></section>
+
+<section id="schedule" class="section schedule"><div class="section-head"><div><p class="eyebrow">CLASS SCHEDULE</p><h2>Book your time.</h2></div><p>Tap an available slot to continue.</p></div><div class="slots" id="slots"></div></section>
+
+<section id="booking" class="section booking"><div><p class="eyebrow">GYM BOOKING</p><h2>Reserve your session.</h2><p>Choose your program, trainer, date and preferred time.</p><form id="bookingForm"><div class="form-grid">
+<label>Full Name<input id="name" required placeholder="Your name"></label><label>Phone<input id="phone" required placeholder="+91"></label>
+<label>Email<input id="email" type="email" required placeholder="you@email.com"></label><label>Membership<select id="plan"><option>Basic</option><option selected>Standard</option><option>Premium</option></select></label>
+<label>Program<select id="program"><option>Strength Training</option><option>HIIT</option><option>Cardio</option><option>Functional Training</option><option>Yoga & Flexibility</option></select></label>
+<label>Trainer<select id="trainer"><option>No preference</option><option>Arun Kumar</option><option>Priya Sharma</option><option>Vikram Raj</option></select></label>
+<label>Date<input id="date" type="date" required></label><label>Time<select id="time"></select></label>
+</div><button class="btn" type="submit">CONFIRM BOOKING →</button></form><div id="confirmation" class="confirmation hidden"></div></section>
+
+<section class="section calculator"><div><p class="eyebrow">FITNESS TOOL</p><h2>Know your BMI.</h2><p>A quick reference to help you understand your current weight category.</p></div><div class="calc"><input id="height" type="number" placeholder="Height (cm)"><input id="weight" type="number" placeholder="Weight (kg)"><button class="btn" onclick="calculateBMI()">CALCULATE</button><div id="bmiResult"></div></div></section>
+
+<section class="section gallery"><div class="section-head"><div><p class="eyebrow">THE STUDIO</p><h2>Train in your element.</h2></div></div><div class="gallery-grid"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=85"></div></section>
+
+<section id="contact" class="section contact"><div><p class="eyebrow">FIND US</p><h2>Come train with us.</h2><p>Replace the sample address below with your actual studio location and Google Maps embed URL before deployment.</p><div class="contact-info"><p>📍 Your Studio Address, Tamil Nadu, India</p><p>📞 +91 98765 43210</p><p>✉️ hello@liteweightfitness.in</p><p>🕐 Mon–Fri 05:30–22:00 • Sat 06:00–21:00 • Sun 07:00–13:00</p></div></div><div class="map"><iframe src="https://www.google.com/maps?q=Chennai%2C%20Tamil%20Nadu&output=embed" loading="lazy" allowfullscreen></iframe></div></section>
+</main>
+
+<footer><div class="logo"><span>LW</span> LITE WEIGHT</div><p>Unisex fitness. Professional results.</p><p>© 2026 Lite Weight Unisex Fitness Studio.</p></footer>
+<div id="toast" class="toast"></div>
+<script src="js/app.js"></script>
+</body></html>
