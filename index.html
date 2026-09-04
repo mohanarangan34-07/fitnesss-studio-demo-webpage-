@@ -1,61 +1,2315 @@
-<!DOCTYPE html>
+!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Lite Weight | Unisex Fitness Studio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#ff4f91">
+
+
+  <title>Happy Birthday, Deepika 🎀</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+  <link
+
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+
+    rel="stylesheet"
+
+  >
+
+
+  <link rel="stylesheet" href="style.css">
+
 </head>
+
+
 <body>
-<header class="nav"><a class="logo" href="#home"><span>LW</span> LITE WEIGHT</a><nav id="navLinks">
-<a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#trainers">Trainers</a><a href="#plans">Membership</a><a href="#schedule">Schedule</a><a href="#booking">Book</a><a href="#contact">Contact</a></nav><button class="menu" onclick="toggleMenu()">☰</button><a class="btn small" href="#booking">JOIN NOW</a></header>
 
-<main>
-<section id="home" class="hero">
-<div class="hero-copy"><p class="eyebrow">UNISEX FITNESS • TRAIN • TRANSFORM</p><h1>Build Strength.<br><em>Build Yourself.</em></h1><p>Premium training, expert coaching and a community designed for every body.</p><div class="actions"><a class="btn" href="#booking">BOOK A SESSION →</a><a class="btn ghost" href="#programs">EXPLORE PROGRAMS</a></div><div class="stats"><div><b>500+</b><span>Members</span></div><div><b>10+</b><span>Expert Trainers</span></div><div><b>20+</b><span>Weekly Classes</span></div></div></div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85" alt="Modern fitness studio"></div>
-</section>
 
-<section id="about" class="section split"><div><p class="eyebrow">ABOUT LITE WEIGHT</p><h2>More than a gym.<br><em>Your fitness journey.</em></h2><p>Lite Weight is a modern unisex fitness studio built around intelligent training, expert support and a welcoming environment. Whether you are starting from zero or chasing your next personal best, our programs adapt to you.</p><div class="feature-grid"><span>✓ Certified Trainers</span><span>✓ Modern Equipment</span><span>✓ Flexible Timings</span><span>✓ Personal Guidance</span></div></div><div class="about-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=85" alt="Fitness training"><div><b>5+</b><small>Years of excellence</small></div></div></section>
+  <!-- Glowing Rainbow Scroll Progress Bar -->
 
-<section id="programs" class="section"><div class="section-head"><div><p class="eyebrow">PROGRAMS</p><h2>Train with purpose.</h2></div><p>Choose a program that matches your goal, fitness level and schedule.</p></div><div class="cards">
-<article class="card"><div class="icon">01</div><h3>Strength Training</h3><p>Build power, muscle and functional strength with progressive resistance.</p><button onclick="selectProgram('Strength Training')">BOOK PROGRAM →</button></article>
-<article class="card"><div class="icon">02</div><h3>HIIT</h3><p>High-intensity sessions designed for conditioning, stamina and calorie burn.</p><button onclick="selectProgram('HIIT')">BOOK PROGRAM →</button></article>
-<article class="card"><div class="icon">03</div><h3>Cardio</h3><p>Improve endurance and cardiovascular fitness with guided training.</p><button onclick="selectProgram('Cardio')">BOOK PROGRAM →</button></article>
-<article class="card"><div class="icon">04</div><h3>Functional Training</h3><p>Move better, feel stronger and improve everyday performance.</p><button onclick="selectProgram('Functional Training')">BOOK PROGRAM →</button></article>
-</div></section>
+  <div id="scrollProgressBar" class="scroll-progress-bar"></div>
 
-<section id="trainers" class="section dark"><div class="section-head"><div><p class="eyebrow">EXPERT TEAM</p><h2>Coaches who care.</h2></div><p>Professional guidance for sustainable progress.</p></div><div class="trainers">
-<div class="trainer"><img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=85"><div><h3>Arun Kumar</h3><p>Strength & Conditioning • 8 Years</p><button onclick="selectTrainer('Arun Kumar')">BOOK TRAINER</button></div></div>
-<div class="trainer"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=85"><div><h3>Priya Sharma</h3><p>Fitness & Wellness • 6 Years</p><button onclick="selectTrainer('Priya Sharma')">BOOK TRAINER</button></div></div>
-<div class="trainer"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=85"><div><h3>Vikram Raj</h3><p>HIIT & Functional • 7 Years</p><button onclick="selectTrainer('Vikram Raj')">BOOK TRAINER</button></div></div>
-</div></section>
 
-<section id="plans" class="section"><div class="section-head"><div><p class="eyebrow">MEMBERSHIP</p><h2>Pick your level.</h2></div></div><div class="plans">
-<div class="plan"><p>BASIC</p><h3>₹999 <small>/ month</small></h3><ul><li>Gym Access</li><li>Cardio Equipment</li><li>Basic Workout Plan</li><li>Locker Access</li></ul><button onclick="choosePlan('Basic')">CHOOSE PLAN</button></div>
-<div class="plan featured"><label>MOST POPULAR</label><p>STANDARD</p><h3>₹1,499 <small>/ month</small></h3><ul><li>Full Gym Access</li><li>Personalized Workout</li><li>Group Classes</li><li>Trainer Guidance</li><li>Locker Access</li></ul><button onclick="choosePlan('Standard')">CHOOSE PLAN</button></div>
-<div class="plan"><p>PREMIUM</p><h3>₹2,499 <small>/ month</small></h3><ul><li>Personal Trainer</li><li>Diet Guidance</li><li>All Fitness Classes</li><li>Progress Tracking</li><li>Priority Booking</li></ul><button onclick="choosePlan('Premium')">CHOOSE PLAN</button></div>
-</div></section>
+  <!-- Interactive Ambient Sparkles & Cursor Magic -->
 
-<section id="schedule" class="section schedule"><div class="section-head"><div><p class="eyebrow">CLASS SCHEDULE</p><h2>Book your time.</h2></div><p>Tap an available slot to continue.</p></div><div class="slots" id="slots"></div></section>
+  <canvas id="sparkleCanvas" class="sparkle-canvas"></canvas>
 
-<section id="booking" class="section booking"><div><p class="eyebrow">GYM BOOKING</p><h2>Reserve your session.</h2><p>Choose your program, trainer, date and preferred time.</p><form id="bookingForm"><div class="form-grid">
-<label>Full Name<input id="name" required placeholder="Your name"></label><label>Phone<input id="phone" required placeholder="+91"></label>
-<label>Email<input id="email" type="email" required placeholder="you@email.com"></label><label>Membership<select id="plan"><option>Basic</option><option selected>Standard</option><option>Premium</option></select></label>
-<label>Program<select id="program"><option>Strength Training</option><option>HIIT</option><option>Cardio</option><option>Functional Training</option><option>Yoga & Flexibility</option></select></label>
-<label>Trainer<select id="trainer"><option>No preference</option><option>Arun Kumar</option><option>Priya Sharma</option><option>Vikram Raj</option></select></label>
-<label>Date<input id="date" type="date" required></label><label>Time<select id="time"></select></label>
-</div><button class="btn" type="submit">CONFIRM BOOKING →</button></form><div id="confirmation" class="confirmation hidden"></div></section>
 
-<section class="section calculator"><div><p class="eyebrow">FITNESS TOOL</p><h2>Know your BMI.</h2><p>A quick reference to help you understand your current weight category.</p></div><div class="calc"><input id="height" type="number" placeholder="Height (cm)"><input id="weight" type="number" placeholder="Weight (kg)"><button class="btn" onclick="calculateBMI()">CALCULATE</button><div id="bmiResult"></div></div></section>
+  <!-- Preloader -->
 
-<section class="section gallery"><div class="section-head"><div><p class="eyebrow">THE STUDIO</p><h2>Train in your element.</h2></div></div><div class="gallery-grid"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=85"></div></section>
+  <div id="preloader">
 
-<section id="contact" class="section contact"><div><p class="eyebrow">FIND US</p><h2>Come train with us.</h2><p>Replace the sample address below with your actual studio location and Google Maps embed URL before deployment.</p><div class="contact-info"><p>📍 Your Studio Address, Tamil Nadu, India</p><p>📞 +91 98765 43210</p><p>✉️ hello@liteweightfitness.in</p><p>🕐 Mon–Fri 05:30–22:00 • Sat 06:00–21:00 • Sun 07:00–13:00</p></div></div><div class="map"><iframe src="https://www.google.com/maps?q=Chennai%2C%20Tamil%20Nadu&output=embed" loading="lazy" allowfullscreen></iframe></div></section>
-</main>
+    <div class="loader-ring"></div>
 
-<footer><div class="logo"><span>LW</span> LITE WEIGHT</div><p>Unisex fitness. Professional results.</p><p>© 2026 Lite Weight Unisex Fitness Studio.</p></footer>
-<div id="toast" class="toast"></div>
-<script src="js/app.js"></script>
-</body></html>
+    <span>Preparing your surprise…</span>
+
+  </div>
+
+
+  <!-- Music Start Prompt -->
+
+  <div
+
+    id="musicStartPrompt"
+
+    class="music-start-prompt"
+
+    role="button"
+
+    tabindex="0"
+
+    aria-label="Tap anywhere to start birthday music"
+
+  >
+
+    <div class="music-start-icon">♫</div>
+
+    <strong>Tap anywhere to begin</strong>
+
+    <span>Birthday music will start automatically 🎵</span>
+
+  </div>
+
+
+  <!-- Navigation -->
+
+  <nav class="nav">
+
+
+    <a class="brand" href="#home">
+
+      D <span>✦</span>
+
+    </a>
+
+
+    <button class="menu-toggle" aria-label="Open menu">
+
+      ☰
+
+    </button>
+
+
+    <div class="nav-links">
+
+
+      <a href="#home">Home</a>
+
+      <a href="#birthday">Birthday</a>
+
+      <a href="#letter">Letter</a>
+
+      <a href="#moments">Moments</a>
+
+      <a href="#wishes">Wishes</a>
+
+      <a href="#music">Music</a>
+
+
+      <button
+
+        class="customize-btn creator-entry"
+
+        id="creatorEntry"
+
+      >
+
+        Creator Mode 🔐
+
+      </button>
+
+
+      <button
+
+        class="icon-btn"
+
+        id="themeToggle"
+
+        aria-label="Toggle theme"
+
+      >
+
+        ☾
+
+      </button>
+
+
+    </div>
+
+  </nav>
+
+
+
+  <!-- Main Content -->
+
+  <main>
+
+
+    <!-- HOME -->
+
+    <section id="home" class="hero section">
+
+
+      <div class="hero-glow"></div>
+
+
+      <div
+
+        class="particle-field"
+
+        id="heroParticles"
+
+      ></div>
+
+
+      <div class="hero-content">
+
+
+        <div class="eyebrow">
+
+          A little birthday surprise
+
+        </div>
+
+
+        <h1>
+
+          Happy Birthday,<br>
+
+          <span id="heroName">Deepika</span>
+
+          <b>🎂</b>
+
+        </h1>
+
+
+        <p>
+
+          Today is all about celebrating you and the wonderful moments ahead.
+
+        </p>
+
+
+        <button
+
+          class="primary-btn"
+
+          id="openSurprise"
+
+        >
+
+          Open Your Birthday Surprise
+
+          <span>✦</span>
+
+        </button>
+
+
+      </div>
+
+
+      <div class="scroll-hint">
+
+        Scroll to explore <span>↓</span>
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- BIRTHDAY -->
+
+    <section id="birthday" class="section intro">
+
+
+      <div class="section-label">
+
+        01 · Birthday
+
+      </div>
+
+
+      <div class="intro-grid">
+
+
+        <div>
+
+          <h2>
+
+            A special day for<br>
+
+            <em>someone special.</em> 🌸
+
+          </h2>
+
+        </div>
+
+
+        <div class="intro-copy">
+
+
+          <p>
+
+            Today is a day to celebrate you, your journey, your dreams,
+
+            and all the wonderful things waiting ahead.
+
+          </p>
+
+
+          <p>
+
+            May this birthday bring you countless smiles, beautiful memories,
+
+            exciting opportunities, and many reasons to look forward to
+
+            the year ahead.
+
+          </p>
+
+
+        </div>
+
+
+      </div>
+
+
+      <div class="countdown-card">
+
+
+        <div>
+
+          <span class="count-label">
+
+            COUNTING DOWN TO YOUR SPECIAL DAY
+
+          </span>
+
+
+          <h3 id="countTitle">
+
+            Your next birthday
+
+          </h3>
+
+        </div>
+
+
+        <div
+
+          class="countdown"
+
+          id="countdown"
+
+        >
+
+
+          <div>
+
+            <strong>00</strong>
+
+            <span>Days</span>
+
+          </div>
+
+
+          <i>:</i>
+
+
+          <div>
+
+            <strong>00</strong>
+
+            <span>Hours</span>
+
+          </div>
+
+
+          <i>:</i>
+
+
+          <div>
+
+            <strong>00</strong>
+
+            <span>Minutes</span>
+
+          </div>
+
+
+          <i>:</i>
+
+
+          <div>
+
+            <strong>00</strong>
+
+            <span>Seconds</span>
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- LETTER -->
+
+    <section
+
+      id="letter"
+
+      class="section letter-section"
+
+    >
+
+
+      <div class="section-label">
+
+        02 · A little note
+
+      </div>
+
+
+      <div class="letter-card">
+
+
+        <div class="letter-top">
+
+
+          <span class="seal">
+
+            D
+
+          </span>
+
+
+          <button
+
+            class="outline-btn"
+
+            id="editLetter"
+
+          >
+
+            Edit Message
+
+          </button>
+
+
+        </div>
+
+
+        <div class="letter-body">
+
+
+          <p class="small-script">
+
+            A birthday note
+
+          </p>
+
+
+          <h2 id="letterTitle">
+
+            Dear Deepika,
+
+          </h2>
+
+
+          <div id="letterMessage">
+
+
+            <div id="letterMessage">
+
+
+    <p>
+
+        Happy Birthday, Deepika! 🎂✨
+
+    </p>
+
+
+    <p>
+
+        Today, I don't want to disturb you or take too much
+
+        of your time.
+
+    </p>
+
+
+    <p>
+
+        I just wanted to wish you on your special day.
+
+    </p>
+
+
+    <p>
+
+        Please don't think anything else about this message.
+
+        There is no hidden expectation, no need to reply,
+
+        and nothing you have to say back.
+
+    </p>
+
+
+    <p>
+
+        I simply wanted to take a moment to wish you well.
+
+    </p>
+
+
+    <p>
+
+        I hope you have a beautiful day filled with genuine
+
+        smiles, peaceful moments, good conversations, and
+
+        people who make your day a little brighter.
+
+    </p>
+
+
+    <p>
+
+        May this new year of your life bring you closer to
+
+        your dreams and give you many opportunities to
+
+        become the person you want to be.
+
+    </p>
+
+
+</div>
+
+
+<p class="signature">
+
+  — <span id="senderName">Unknown</span>
+
+</p>
+
+
+        </div>
+
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- MOMENTS -->
+
+    <section
+
+      id="moments"
+
+      class="section moments"
+
+    >
+
+
+      <div class="section-label">
+
+        03 · Moments
+
+      </div>
+
+
+      <div class="section-heading">
+
+
+        <div>
+
+
+          <h2>
+
+            A little birthday
+
+            <em>universe.</em> ✨
+
+          </h2>
+
+
+          <p>
+
+            No photos needed. Add yours anytime.
+
+          </p>
+
+
+        </div>
+
+
+        <label class="upload-btn">
+
+          + Add Your Photos
+
+          <input
+
+            id="photoInput"
+
+            type="file"
+
+            accept="image/*"
+
+            multiple
+
+            hidden
+
+          >
+
+        </label>
+
+
+      </div>
+
+
+      <div
+
+        id="universe"
+
+        class="birthday-universe"
+
+      >
+
+
+        <div class="universe-stars"></div>
+
+        <div class="shooting-star s-star-1"></div>
+
+        <div class="shooting-star s-star-2"></div>
+
+        <div class="shooting-star s-star-3"></div>
+
+
+        <div class="balloon b1"></div>
+
+        <div class="balloon b2"></div>
+
+        <div class="balloon b3"></div>
+
+
+        <div class="gift gift-left">
+
+          🎁
+
+        </div>
+
+
+        <div class="gift gift-right">
+
+          🎁
+
+        </div>
+
+
+        <div class="cake-scene">
+
+
+          <div class="cake">
+
+
+            <div class="candle">
+
+              <span></span>
+
+            </div>
+
+
+            <div class="candle c2">
+
+              <span></span>
+
+            </div>
+
+
+            <div class="candle c3">
+
+              <span></span>
+
+            </div>
+
+
+            <div class="cake-top"></div>
+
+
+            <div class="cake-body">
+
+              <i></i>
+
+              <i></i>
+
+              <i></i>
+
+            </div>
+
+
+          </div>
+
+
+          <h3 id="universeName">
+
+            Deepika ✨
+
+          </h3>
+
+
+          <p>
+
+            Wishing you a beautiful birthday and an amazing year ahead.
+
+          </p>
+
+
+        </div>
+
+
+      </div>
+
+
+      <div
+
+        id="gallery"
+
+        class="gallery hidden"
+
+      ></div>
+
+
+    </section>
+
+
+
+    <!-- MAKE A WISH -->
+
+    <section class="section cake-section">
+
+
+      <div class="wish-cake-card">
+
+
+        <div class="cake-illustration">
+
+
+          <div class="flame f1"></div>
+
+          <div class="flame f2"></div>
+
+          <div class="flame f3"></div>
+
+          <div class="candle-smoke sm1"></div>
+
+          <div class="candle-smoke sm2"></div>
+
+          <div class="candle-smoke sm3"></div>
+
+
+          <div class="candle-line">
+
+            <i></i>
+
+            <i></i>
+
+            <i></i>
+
+          </div>
+
+
+          <div class="cake-layer top"></div>
+
+          <div class="cake-layer middle"></div>
+
+          <div class="cake-layer bottom"></div>
+
+
+        </div>
+
+
+        <div>
+
+
+          <div class="section-label">
+
+            Make a wish
+
+          </div>
+
+
+          <h2>
+
+            Close your eyes.<br>
+
+            <em>Make it count.</em> ✨
+
+          </h2>
+
+
+          <button
+
+            class="primary-btn"
+
+            id="wishBtn"
+
+          >
+
+            Make a Wish ✨
+
+          </button>
+
+
+          <p
+
+            id="wishResult"
+
+            class="wish-result"
+
+          ></p>
+
+
+        </div>
+
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- WISHES -->
+
+    <section
+
+      id="wishes"
+
+      class="section wishes-section"
+
+    >
+
+
+      <div class="section-label">
+
+        04 · Wishes
+
+      </div>
+
+
+      <div class="section-heading centered">
+
+
+        <h2>
+
+          Wishes <em>for you.</em> 🌷
+
+        </h2>
+
+
+        <p>
+
+          Little reminders for a wonderful year ahead.
+
+        </p>
+
+
+      </div>
+
+
+      <div class="wish-grid">
+
+
+        <article>
+
+          <span>01</span>
+
+          <h3>Happiness</h3>
+
+          <p>
+
+            May your days always have plenty of reasons to smile.
+
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <span>02</span>
+
+          <h3>Success</h3>
+
+          <p>
+
+            May every goal you work toward become a beautiful achievement.
+
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <span>03</span>
+
+          <h3>Adventure</h3>
+
+          <p>
+
+            May the coming year bring exciting experiences and opportunities.
+
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <span>04</span>
+
+          <h3>Memories</h3>
+
+          <p>
+
+            May you create countless moments worth remembering.
+
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <span>05</span>
+
+          <h3>Dreams</h3>
+
+          <p>
+
+            May you get closer to everything you dream about.
+
+          </p>
+
+        </article>
+
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- WISH WALL -->
+
+    <section class="section wish-wall-section">
+
+
+      <div class="wish-wall-card">
+
+
+        <div class="section-label">
+
+          05 · Wish wall
+
+        </div>
+
+
+        <h2>
+
+          Birthday Wish Wall ✨
+
+        </h2>
+
+
+        <p>
+
+          Leave a short birthday wish.
+
+        </p>
+
+
+        <div class="wish-form">
+
+
+          <input
+
+            id="wishInput"
+
+            maxlength="120"
+
+            placeholder="Write a birthday wish…"
+
+          >
+
+
+          <button
+
+            class="primary-btn"
+
+            id="addWish"
+
+          >
+
+            Add Wish
+
+          </button>
+
+
+        </div>
+
+
+        <div
+
+          id="wishWall"
+
+          class="wish-wall"
+
+        ></div>
+
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- MUSIC -->
+
+    <section
+
+      id="music"
+
+      class="section music-section"
+
+    >
+
+
+      <div class="music-card">
+
+
+        <div class="record-container" id="recordContainer">
+
+          <div class="record">
+
+            <span>♫</span>
+
+          </div>
+
+        </div>
+
+
+        <div>
+
+
+          <div class="section-label">
+
+            06 · Music
+
+          </div>
+
+
+          <h2>
+
+            Press play. Let the moment begin. 🎵
+
+          </h2>
+
+
+          <p>
+
+            Add your own birthday music below.
+
+            The selected track can be played immediately.
+
+          </p>
+
+
+          <label class="music-upload">
+
+            ＋ Add Music
+
+
+            <input
+
+              id="musicInput"
+
+              type="file"
+
+              accept="audio/*"
+
+              hidden
+
+            >
+
+          </label>
+
+
+          <!-- CORRECT MUSIC PATH -->
+
+          <div
+
+            class="selected-track"
+
+            id="selectedTrack"
+
+          >
+
+            Default: website.mp3
+
+          </div>
+
+
+          <!-- CORRECT AUDIO PATH -->
+
+          <audio
+
+            id="audio"
+
+            preload="auto"
+
+            loop
+
+            playsinline
+
+          >
+
+            <source
+
+              src="website.mp3"
+
+              type="audio/mpeg"
+
+            >
+
+          </audio>
+
+
+          <div class="player">
+
+
+            <button
+
+              id="playBtn"
+
+              class="play-btn"
+
+            >
+
+              ▶
+
+            </button>
+
+
+            <div class="track">
+
+
+              <div class="track-header">
+
+                <div class="track-name">
+
+                  Birthday Music
+
+                </div>
+
+                <div class="equalizer" id="equalizer">
+
+                  <span></span><span></span><span></span><span></span>
+
+                  <span></span><span></span><span></span><span></span>
+
+                  <span></span><span></span><span></span><span></span>
+
+                </div>
+
+              </div>
+
+
+              <div class="progress">
+
+                <span id="progressBar"></span>
+
+              </div>
+
+
+            </div>
+
+
+            <button
+
+              id="muteBtn"
+
+              class="mini-btn"
+
+            >
+
+              🔊
+
+            </button>
+
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+
+
+    </section>
+
+
+
+    <!-- FINAL -->
+
+    <section class="final section">
+
+
+      <div class="final-glow"></div>
+
+
+      <div class="section-label">
+
+        One last thing
+
+      </div>
+
+
+      <h2>
+
+        Once again,<br>
+
+        <em>
+
+          Happy Birthday,
+
+          <span id="finalName">Deepika</span>!
+
+        </em>
+
+        🎂🎀
+
+      </h2>
+
+
+      <p>
+
+        Wishing you a wonderful year filled with happiness,
+
+        success, unforgettable memories, and plenty of reasons
+
+        to smile.
+
+      </p>
+
+
+      <div class="final-sign">
+
+        — <span id="finalSender">Mohan</span>
+
+      </div>
+
+
+      <button
+
+        class="outline-btn light"
+
+        id="replay"
+
+      >
+
+        Replay the Birthday Surprise ✨
+
+      </button>
+
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- Floating Music Icon -->
+
+  <div
+
+    class="music-float"
+
+    id="musicFloat"
+
+  >
+
+    🎵
+
+  </div>
+
+
+
+  <!-- LETTER MODAL -->
+
+  <div
+
+    class="modal-backdrop"
+
+    id="letterModal"
+
+  >
+
+
+    <div class="modal">
+
+
+      <button
+
+        class="close"
+
+        data-close="letterModal"
+
+      >
+
+        ×
+
+      </button>
+
+
+      <div class="section-label">
+
+        Edit your note
+
+      </div>
+
+
+      <h2>
+
+        Personalize the message 💌
+
+      </h2>
+
+
+      <label>
+
+        Name
+
+        <input id="editName">
+
+      </label>
+
+
+      <label>
+
+        Personal Message
+
+        <textarea
+
+          id="editMessage"
+
+          rows="8"
+
+        ></textarea>
+
+      </label>
+
+
+      <label>
+
+        From
+
+        <input id="editSender">
+
+      </label>
+
+
+      <div class="modal-actions">
+
+
+        <button
+
+          class="outline-btn"
+
+          id="resetLetter"
+
+        >
+
+          Reset
+
+        </button>
+
+
+        <button
+
+          class="primary-btn"
+
+          id="saveLetter"
+
+        >
+
+          Save Message
+
+        </button>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+  <!-- CUSTOMIZE MODAL -->
+
+  <div
+
+    class="modal-backdrop"
+
+    id="customizeModal"
+
+  >
+
+
+    <div class="modal">
+
+
+      <button
+
+        class="close"
+
+        data-close="customizeModal"
+
+      >
+
+        ×
+
+      </button>
+
+
+      <div class="section-label">
+
+        Customize
+
+      </div>
+
+
+      <h2>
+
+        Make it yours ✨
+
+      </h2>
+
+
+      <label>
+
+        Birthday Name
+
+        <input id="customName">
+
+      </label>
+
+
+      <label>
+
+        Sender Name
+
+        <input id="customSender">
+
+      </label>
+
+
+      <label>
+
+        Birthday Date
+
+        <input
+
+          id="customDate"
+
+          type="date"
+
+        >
+
+      </label>
+
+
+      <div class="modal-actions">
+
+
+        <button
+
+          class="outline-btn"
+
+          id="resetAll"
+
+        >
+
+          Reset
+
+        </button>
+
+
+        <button
+
+          class="primary-btn"
+
+          id="saveCustom"
+
+        >
+
+          Save Changes
+
+        </button>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+  <!-- Toast -->
+
+  <div
+
+    class="toast"
+
+    id="toast"
+
+  >
+
+    Saved successfully ✨
+
+  </div>
+
+
+
+  <!-- Page Transition -->
+
+  <div
+
+    class="page-transition"
+
+    id="pageTransition"
+
+    aria-hidden="true"
+
+  >
+
+
+    <div class="transition-logo">
+
+      D <span>✦</span>
+
+    </div>
+
+
+    <div class="transition-line"></div>
+
+
+  </div>
+
+
+
+  <!-- SETTINGS MODAL -->
+
+  <div
+
+    class="modal-backdrop"
+
+    id="settingsModal"
+
+  >
+
+
+    <div class="modal settings-modal">
+
+
+      <button
+
+        class="close"
+
+        data-close="settingsModal"
+
+      >
+
+        ×
+
+      </button>
+
+
+      <div class="section-label">
+
+        Website settings
+
+      </div>
+
+
+      <h2>
+
+        Settings ⚙️
+
+      </h2>
+
+
+      <p class="settings-intro">
+
+        Use these controls to personalize the birthday experience.
+
+        Your changes are saved in this browser.
+
+      </p>
+
+
+
+      <!-- Settings Music -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          🎵 Music
+
+        </h3>
+
+
+        <p id="settingsMusicStatus">
+
+          Default music: website.mp3
+
+        </p>
+
+
+        <label class="music-upload settings-upload">
+
+
+          ＋ Add / Change Music
+
+
+          <input
+
+            id="settingsMusicInput"
+
+            type="file"
+
+            accept="audio/*"
+
+            hidden
+
+          >
+
+
+        </label>
+
+
+        <button
+
+          class="outline-btn settings-btn"
+
+          id="removeMusic"
+
+        >
+
+          Use Default Music
+
+        </button>
+
+
+      </div>
+
+
+
+      <!-- Settings Message -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          💌 Birthday Message
+
+        </h3>
+
+
+        <p>
+
+          Edit the name, message, and sender from here.
+
+        </p>
+
+
+        <button
+
+          class="primary-btn settings-btn"
+
+          id="settingsEditMessage"
+
+        >
+
+          Edit Birthday Message
+
+        </button>
+
+
+      </div>
+
+
+
+      <!-- Appearance -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          🎀 Appearance
+
+        </h3>
+
+
+        <button
+
+          class="outline-btn settings-btn"
+
+          id="settingsTheme"
+
+        >
+
+          Toggle Light / Dark Mode
+
+        </button>
+
+
+      </div>
+
+
+
+      <!-- Date -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          📅 Birthday Date
+
+        </h3>
+
+
+        <input
+
+          id="settingsDate"
+
+          type="date"
+
+        >
+
+
+      </div>
+
+
+
+      <div class="modal-actions">
+
+
+        <button
+
+          class="outline-btn"
+
+          data-close="settingsModal"
+
+        >
+
+          Close
+
+        </button>
+
+
+        <button
+
+          class="primary-btn"
+
+          id="saveSettings"
+
+        >
+
+          Save Settings
+
+        </button>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+  <!-- CREATOR LOGIN -->
+
+  <div
+
+    class="modal-backdrop"
+
+    id="creatorLoginModal"
+
+  >
+
+
+    <div class="modal creator-login">
+
+
+      <button
+
+        class="close"
+
+        data-close="creatorLoginModal"
+
+      >
+
+        ×
+
+      </button>
+
+
+      <div class="section-label">
+
+        Private access
+
+      </div>
+
+
+      <h2>
+
+        Creator Mode 🔐
+
+      </h2>
+
+
+      <p>
+
+        Editing controls are private.
+
+        Enter your creator password to manage this birthday website.
+
+      </p>
+
+
+      <label>
+
+        Password
+
+
+        <input
+
+          id="creatorPassword"
+
+          type="password"
+
+          placeholder="Enter password"
+
+        >
+
+      </label>
+
+
+      <p
+
+        class="login-error"
+
+        id="loginError"
+
+      ></p>
+
+
+      <div class="modal-actions">
+
+
+        <button
+
+          class="outline-btn"
+
+          data-close="creatorLoginModal"
+
+        >
+
+          Cancel
+
+        </button>
+
+
+        <button
+
+          class="primary-btn"
+
+          id="creatorLogin"
+
+        >
+
+          Unlock Creator Mode
+
+        </button>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+  <!-- CREATOR PANEL -->
+
+  <div
+
+    class="modal-backdrop"
+
+    id="creatorPanelModal"
+
+  >
+
+
+    <div class="modal creator-panel">
+
+
+      <button
+
+        class="close"
+
+        data-close="creatorPanelModal"
+
+      >
+
+        ×
+
+      </button>
+
+
+      <div class="section-label">
+
+        Private dashboard
+
+      </div>
+
+
+      <h2>
+
+        Creator Mode ⚙️
+
+      </h2>
+
+
+      <p class="settings-intro">
+
+        Only use this area before sharing the website.
+
+        Deepika will not see these controls in Visitor Mode.
+
+      </p>
+
+
+
+      <!-- Creator Message -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          💌 Birthday Message
+
+        </h3>
+
+
+        <p>
+
+          Edit the birthday name, message, and sender.
+
+        </p>
+
+
+        <button
+
+          class="primary-btn settings-btn"
+
+          id="creatorEditMessage"
+
+        >
+
+          Edit Birthday Message
+
+        </button>
+
+
+      </div>
+
+
+
+      <!-- Creator Music -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          🎵 Music
+
+        </h3>
+
+
+        <p>
+
+          Add or replace the music used by the birthday experience.
+
+        </p>
+
+
+        <label class="music-upload settings-upload">
+
+
+          ＋ Add / Change Music
+
+
+          <input
+
+            id="creatorMusicInput"
+
+            type="file"
+
+            accept="audio/*"
+
+            hidden
+
+          >
+
+
+        </label>
+
+
+        <div
+
+          class="selected-track"
+
+          id="creatorMusicStatus"
+
+        >
+
+          Default: website.mp3
+
+        </div>
+
+
+        <button
+
+          class="outline-btn settings-btn"
+
+          id="creatorRemoveMusic"
+
+        >
+
+          Use Default Music
+
+        </button>
+
+
+      </div>
+
+
+
+      <!-- Creator Date -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          📅 Birthday Date
+
+        </h3>
+
+
+        <input
+
+          id="creatorDate"
+
+          type="date"
+
+        >
+
+
+      </div>
+
+
+
+      <!-- Creator Photos -->
+
+      <div class="settings-group">
+
+
+        <h3>
+
+          📸 Photos
+
+        </h3>
+
+
+        <p>
+
+          Photos are optional.
+
+          Add them from the Moments section when preparing the site.
+
+        </p>
+
+
+      </div>
+
+
+
+      <!-- Creator Actions -->
+
+      <div class="modal-actions">
+
+
+        <button
+
+          class="outline-btn"
+
+          id="previewVisitor"
+
+        >
+
+          Preview Visitor Mode
+
+        </button>
+
+
+        <button
+
+          class="primary-btn"
+
+          id="saveCreator"
+
+        >
+
+          Save & Lock
+
+        </button>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+
+  <!-- Creator Badge -->
+
+  <div
+
+    class="creator-badge"
+
+    id="creatorBadge"
+
+  >
+
+    CREATOR MODE · PRIVATE
+
+  </div>
+
+
+
+  <!-- Existing JavaScript -->
+
+  <script src="script.js"></script>
+
+
+
+  <!-- CLICK / TOUCH ANYWHERE MUSIC -->
+
+  <script>
+
+    (function () {
+
+
+      let musicStarted = false;
+
+
+      function startBirthdayMusic() {
+
+
+        if (musicStarted) return;
+
+
+        const audio = document.getElementById("audio");
+
+
+        if (!audio) return;
+
+
+        audio.volume = 0.5;
+
+
+        audio.play()
+
+          .then(function () {
+
+
+            musicStarted = true;
+
+
+            const prompt =
+
+              document.getElementById("musicStartPrompt");
+
+
+            if (prompt) {
+
+              prompt.style.display = "none";
+
+            }
+
+
+            const musicFloat =
+
+              document.getElementById("musicFloat");
+
+
+            if (musicFloat) {
+
+              musicFloat.classList.add("playing");
+
+            }
+
+
+          })
+
+          .catch(function (error) {
+
+
+            console.log(
+
+              "Music playback was blocked:",
+
+              error
+
+            );
+
+
+          });
+
+
+      }
+
+
+      document.addEventListener(
+
+        "pointerdown",
+
+        startBirthdayMusic,
+
+        {
+
+          once: false,
+
+          passive: true
+
+        }
+
+      );
+
+
+      const prompt =
+
+        document.getElementById("musicStartPrompt");
+
+
+      if (prompt) {
+
+
+        prompt.addEventListener(
+
+          "keydown",
+
+          function (event) {
+
+
+            if (
+
+              event.key === "Enter" ||
+
+              event.key === " "
+
+            ) {
+
+
+              event.preventDefault();
+
+
+              startBirthdayMusic();
+
+
+            }
+
+
+          }
+
+        );
+
+
+      }
+
+
+    })();
+
+  </script>
+
+
+</body>
+
+</html>
+
